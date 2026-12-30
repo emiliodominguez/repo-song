@@ -2,6 +2,10 @@
 
 All notable changes to this project. Versions follow [semver](https://semver.org); any change to how a repo sounds is at least a minor version.
 
+## 0.1.1
+
+- Development dependencies updated, which clears every known advisory in the toolchain. Songs sound the same.
+
 ## 0.1.0
 
 First release.

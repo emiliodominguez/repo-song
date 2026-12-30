@@ -1,6 +1,6 @@
 {
 	"name": "repo-song",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Every git repo has a song. Turns a repository's history into a lofi track played on real sampled instruments.",
 	"keywords": [
 		"git",
@@ -56,19 +56,19 @@
 		"prepublishOnly": "pnpm check"
 	},
 	"devDependencies": {
-		"@commitlint/cli": "21.2.3",
-		"@commitlint/config-conventional": "21.2.3",
-		"@stylistic/eslint-plugin": "5.10.0",
-		"@types/node": "26.6.2",
-		"eslint-plugin-jsdoc": "64.5.4",
+		"@commitlint/cli": "21.3.0",
+		"@commitlint/config-conventional": "21.3.0",
+		"@stylistic/eslint-plugin": "6.1.2",
+		"@types/node": "26.6.12",
+		"eslint-plugin-jsdoc": "65.11.0",
 		"eslint-plugin-simple-import-sort": "14.0.0",
 		"husky": "9.1.7",
-		"lint-staged": "17.5.1",
-		"oxlint": "1.85.0",
-		"oxlint-tsgolint": "7.0.2002",
-		"prettier": "3.9.8",
+		"lint-staged": "17.7.1",
+		"oxlint": "1.100.0",
+		"oxlint-tsgolint": "7.1.2000",
+		"prettier": "3.10.3",
 		"typescript": "6.0.3",
-		"vitest": "5.0.1"
+		"vitest": "5.1.2"
 	},
 	"publishConfig": {
 		"access": "public"
